@@ -1,0 +1,27 @@
+---
+---
+
+@import "minima";
+
+.center-hr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    hr {
+        margin: 18px 20px 30px 20px;
+        width: 200px;
+    }
+}
+
+details {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+
+    summary {
+        width: fit-content;
+        align-self: center;
+        cursor: pointer;
+    }
+}
